@@ -7,7 +7,7 @@
 A modern Android app to practise stocks, options and SIPs with free coins.</p>
 
 <p align="center">
-  <a href="https://github.com/Rahul-Dahale/TradeQuest/releases/download/v0.0.1/TradeQuest.apk">
+  <a href="https://github.com/Rahul-Dahale/TradeQuest/releases/download/v1.0.1/TradeQuest_v01.0.2.apk">
     <img src="https://img.shields.io/badge/%E2%AC%87%20Download-TradeQuest.apk-4338CA?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/>
   </a>
 </p>
