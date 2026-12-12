@@ -37,11 +37,14 @@ A modern Android app to practise stocks, options and SIPs with free coins.</p>
 | | |
 |---|---|
 | 🔐 **Accounts & security** | Email + password sign-up, forgot-password by email, show/hide password, 4-digit **PIN lock** on every open |
-| 📈 **Stocks** | Live-style prices, line / area / candlestick / bar charts with touch-to-read prices, RSI, watchlist |
-| 🛒 **Trading** | Buy and sell in **Delivery** or **Intraday (5x)** with realistic brokerage, STT, stamp duty, exchange fees and GST shown before you confirm |
+| 📈 **Stocks & charts** | Candlestick, line, area and bar charts with 1 / 5 / 15-candle timeframes, moving averages, Bollinger bands, volume, RSI and MACD, touch-to-read prices, plain-language chart signals and a built-in strategy guide. Nifty 50, Sensex and Nifty Bank open their own index charts |
+| 🛒 **Trading** | Full order ticket: **NSE / BSE**, Delivery or Intraday (5x), Market or **Limit** orders, **Day / IOC** validity, **disclosed quantity** and **stop-loss** on intraday trades, with realistic brokerage, STT, stamp duty, exchange fees and GST shown before you confirm |
+| 🔔 **Notifications** | A bell with alerts for buys and sells, limit orders, stop-loss triggers, SIP auto-debits, IPO results and coin transfers |
+| 🧾 **Orders** | Open (pending) orders you can cancel, plus executed and cancelled history with full order details |
+| 🚀 **IPO** | Browse IPOs, apply with lots, and track allotment and refunds |
 | 🧭 **Screeners** | Top gainers & losers, trending, most bought, Open = Low, intraday recovery, momentum burst, RSI oversold, bullish crossover, exchange arbitrage |
 | 🧮 **Options** | Option chain for Nifty 50, Sensex and Nifty Bank with buy and exit |
-| 🔁 **SIP & mutual funds** | Start monthly SIPs in index, large-, mid- and small-cap and other funds |
+| 🔁 **SIP & mutual funds** | A separate SIP section: start monthly SIPs, automatic monthly debit, stop, resume or redeem. SIPs are kept apart from the stock portfolio |
 | 💼 **Portfolio** | Current value, total and 1-day returns, sector allocation, holdings, positions, options and SIPs with P&L |
 | 📑 **Reports** | Ledger, transactions, profit & loss, tax, tax-loss harvesting, dividends, bill, contracts, margin, retention, interest |
 | 🛠 **Account actions** | Corporate actions, margin pledge, MTF and post-trade authorisation, revoke scripts, fraud report |
@@ -50,6 +53,7 @@ A modern Android app to practise stocks, options and SIPs with free coins.</p>
 | 🗑 **Account control** | Change password, change PIN, log out, or delete your account for good from Profile |
 | 🎨 **Look & feel** | Light, dark and auto theme, first-time tutorial, clean card-based design |
 | ☁️ **Cloud sync** | Your account, coins, holdings and orders follow you to any phone through Firebase |
+
 
 ## 🖼 Screenshots
 
