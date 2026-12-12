@@ -1,0 +1,7 @@
+{
+  "name": "tradequest-admin",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Owner-only helper scripts for TradeQuest",
+  "dependencies": { "firebase-admin": "^12.0.0" }
+}

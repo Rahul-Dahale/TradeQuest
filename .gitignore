@@ -1,0 +1,19 @@
+# Android / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# Secrets. NEVER commit these.
+google-services.json
+**/serviceAccountKey.json
+*.jks
+*.keystore
+admin/node_modules/
