@@ -11,8 +11,8 @@
 <h1 align="center">TradeQuest</h1>
 <p align="center"><b>Learn how the stock market works, one trade at a time.</b>
 A modern Android app to practise stocks, options and SIPs with free coins.</p>
-
 </br>
+</div>
 
 <p align="center">
   <a href="https://github.com/Rahul-Dahale/TradeQuest/releases/download/v1.0.1/TradeQuest_v01.0.2.apk">
