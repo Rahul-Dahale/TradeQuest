@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TradeQuest</title><link rel="stylesheet" href="style.css">
+<script>window.TQ_TOKEN="__TQ_TOKEN__"</script></head>
+<body>
+<div id="login" class="hidden"><div class="card login-box">
+  <h1>📈 TradeQuest</h1><div class="muted small">Practice trading with real prices. Same login as the phone app.</div>
+  <div class="tabs"><button class="tab on" data-a="tab-login">Log in</button><button class="tab" data-a="tab-signup">Create account</button></div>
+  <div id="f-signup" class="hidden"><label>Your name</label><input id="su-name" autocomplete="name"><label>Username (3-15 letters, numbers, _)</label><input id="su-user" autocomplete="username"></div>
+  <label>Email</label><input id="em" type="email" autocomplete="email"><label>Password</label><input id="pw" type="password" autocomplete="current-password">
+  <div id="f-ref" class="hidden"><label>Friend's username (optional, +5,000 coins)</label><input id="su-ref"></div>
+  <div class="row" style="margin-top:10px"><label class="auto" style="margin:0"><input id="rem" type="checkbox" checked> Stay signed in</label><a class="auto small" href="#" data-a="forgot">Forgot password?</a></div>
+  <button class="btn pri full" id="go" data-a="submit">Log in</button><div class="err" id="login-err"></div>
+  <div class="muted small" id="cfg-warn"></div>
+</div></div>
+<div id="app" class="hidden">
+  <nav id="side"><div class="logo">📈 <span>TradeQuest</span></div>
+    <input id="find" list="cos" placeholder="Search company"><datalist id="cos"></datalist>
+    <a class="nav" href="#/home" data-r="home">🏠 <span class="t">Home</span></a><a class="nav" href="#/portfolio" data-r="portfolio">💼 <span class="t">Portfolio</span></a>
+    <a class="nav" href="#/options" data-r="options">🧮 <span class="t">Options</span></a><a class="nav" href="#/orders" data-r="orders">🧾 <span class="t">Orders</span></a>
+    <a class="nav" href="#/learn" data-r="learn">🎓 <span class="t">Learn</span></a><a class="nav" href="#/account" data-r="account">👤 <span class="t">Account</span></a>
+    <div class="foot"><div id="feed" class="small muted"></div><div id="who" class="small" style="margin-top:6px"></div></div></nav>
+  <main id="main"></main>
+</div>
+<div id="toast"></div>
+<script src="js/lwc.js"></script><script src="js/model.js"></script><script src="js/analysis.js"></script><script src="js/broker.js"></script><script src="js/lessons.js"></script><script src="js/feed.js"></script><script src="js/learn.js"></script><script src="js/app.js"></script>
+<script>TQF.STOCKS.forEach((s) => document.getElementById('cos').add ? 0 : document.getElementById('cos').appendChild(new Option(s.name, s.sym)));
+document.getElementById('find').addEventListener('change', (e) => { const v = e.target.value.trim().toLowerCase(); if (!v) return; const s = TQF.STOCKS.find((x) => x.sym.toLowerCase() === v) || TQF.STOCKS.find((x) => x.name.toLowerCase().includes(v)); if (s) { location.hash = '#/stock/' + s.sym; e.target.value = ''; } });</script>
+</body></html>

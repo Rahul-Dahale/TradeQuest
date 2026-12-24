@@ -1,0 +1,4 @@
+## Optional backup price feed key (never commit the real file)
+BACKUP_FEED_KEY=
+## Android SDK path (Android Studio fills this in for you)
+# sdk.dir=C:\\Users\\you\\AppData\\Local\\Android\\Sdk

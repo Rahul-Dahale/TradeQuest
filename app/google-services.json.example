@@ -1,0 +1,6 @@
+{
+  "_comment": "Example only. Download your real google-services.json from Firebase console > Project settings > Your apps > Android (package com.tradequest) and put it at app/google-services.json. That file is git-ignored.",
+  "project_info": { "project_number": "000000000000", "project_id": "your-project-id", "storage_bucket": "your-project-id.appspot.com" },
+  "client": [],
+  "configuration_version": "1"
+}
